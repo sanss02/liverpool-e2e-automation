@@ -1,0 +1,28 @@
+{
+  "name": "liverpool-e2e-automation",
+  "version": "1.0.0",
+  "description": "Challenge to evaluate the ability to design a test automation framework",
+  "main": "index.js","scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:ui": "npx playwright test --ui",
+    "report": "npx playwright show-report"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sanss02/liverpool-e2e-automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sanss02/liverpool-e2e-automation/issues"
+  },
+  "homepage": "https://github.com/sanss02/liverpool-e2e-automation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.2.0"
+  }
+}
